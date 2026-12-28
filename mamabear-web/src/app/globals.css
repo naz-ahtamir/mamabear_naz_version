@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+:root {
+  --mb-bg: #FFF7FA;
+  --mb-surface: #FFFFFF;
+  --mb-pink: #FACBD8;
+  --mb-rose: #D5557E;
+  --mb-brown: #6C4735;
+  --mb-ink: #3B261B;
+  --mb-muted: #7A5D4E;
+  --mb-line: #F0D4DE;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 64px;
+}
+
+body {
+  background-color: var(--mb-bg);
+  color: var(--mb-ink);
+  font-family: "Urbanist", system-ui, sans-serif;
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: "Quicksand", "Urbanist", system-ui, sans-serif;
+}
+
+/* Mobile Scroll Snap: Vertical sections & horizontal product carousels */
+@media (max-width: 768px) {
+  html {
+    scroll-snap-type: y proximity;
+    scroll-padding-top: 60px;
+  }
+
+  .mobile-snap-section {
+    scroll-snap-align: start;
+  }
+
+  .mobile-snap-carousel {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 16px;
+    gap: 12px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .mobile-snap-carousel::-webkit-scrollbar {
+    display: none;
+  }
+
+  .mobile-snap-carousel > * {
+    flex: 0 0 82%;
+    scroll-snap-align: start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+    scroll-snap-type: none;
+  }
+}

@@ -1,0 +1,39 @@
+# Excluded docs & reference workspace
+PRD.md
+Revou x Mamabear Workingspace/
+.foldline/
+**/.foldline/
+
+# Secrets & environment files (keep .env.example)
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Python / FastAPI
+.venv/
+**/.venv/
+venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+**/.pytest_cache/
+*.db
+*.sqlite*
+
+# Node / Next.js
+node_modules/
+**/node_modules/
+.next/
+**/.next/
+out/
+dist/
+*.tsbuildinfo
+next-env.d.ts
+
+# OS
+.DS_Store
+Thumbs.db
